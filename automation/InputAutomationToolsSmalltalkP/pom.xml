@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>InputAutomationToolsSmalltalk</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>InputAutomationToolsSmalltalk</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <!--
+        <module>../AllBinaryCoreJavaLibrarySmalltalkM</module>        
+        -->
+
+        <module>../../replace_these_stub_projects/osgi/YourOSGIComponentLibrarySmalltalkM</module>
+        <module>../../allbinary_src/AllBinaryOSGIJavaLibrarySmalltalkM</module>
+
+        <module>../../graphics/ColorJavaLibrarySmalltalkM</module>
+        <module>../../graphics/ImageJavaLibrarySmalltalkM</module>
+        <module>../../graphics/ImageComparisonJavaLibrarySmalltalkM</module>
+        <module>../../graphics/AdvancedImageJ2SEJavaLibrarySmalltalkM</module>
+        
+        <module>../InputAutomationModuleJavaLibrarySmalltalkM</module>
+        
+        <module>../InputAutomationActionScriptJavaLibrarySmalltalkM</module>
+        <module>../InputAutomationGenericModuleJavaLibrarySmalltalkM</module>
+        <module>../InputAutomationGeneric2ModuleJavaLibrarySmalltalkM</module>
+
+        <module>../../allbinary_src/HelpJavaLibrarySmalltalkM</module>
+        <module>../InputAutomationJavaLibrarySmalltalkM</module>
+
+        <module>../InputAutomationJavaApplicationSmalltalkM</module>
+        
+        <module>../../game/InputAutomationGameModulesJavaLibrarySmalltalkM</module>
+        
+        <module>../AllBinaryCoreJavaLibrarySmalltalkM</module>
+    </modules>
+
+</project>
+

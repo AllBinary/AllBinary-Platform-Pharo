@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPSmalltalk</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPSmalltalk</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibrarySmalltalkP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibrarySmalltalkM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibrarySmalltalkM</module>        
+
+        <module>../data/DataTableInterfacesSmalltalkM</module>
+        
+        <module>../QueueJavaLibrarySmalltalkM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibrarySmalltalkM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibrarySmalltalkM</module>
+
+        <module>../JavaUtilLibrarySmalltalkM</module>
+        <module>../NullInitInfoJavaLibrarySmalltalkM</module>        
+        <module>../InitInfoJavaLibrarySmalltalkM</module>
+        <module>../PreLoaderHttpJavaLibrarySmalltalkM</module>
+        
+        <module>../TagsBaseJavaLibrarySmalltalkM</module>
+        <module>../CustomLoaderJavaLibrarySmalltalkM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibrarySmalltalkM</module>
+        <module>../logic/data/file/FileJavaLibrarySmalltalkM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibrarySmalltalkM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibrarySmalltalkM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibrarySmalltalkM</module>
+
+        <module>../VisualStyleJavaLibrarySmalltalkM</module>
+
+        <module>../ConfigurationJavaLibrarySmalltalkM</module>
+
+        <module>../VisualTransformBaseJavaLibrarySmalltalkM</module>
+
+        <module>../CategoryBaseJavaLibrarySmalltalkM</module>
+        <module>../CategoryJavaLibrarySmalltalkM</module>
+
+        <module>../UserJavaLibrarySmalltalkM</module>
+
+        <module>../PaymentGatewayBaseJavaLibrarySmalltalkM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibrarySmalltalkM</module>
+        <module>../PaymentGatewayJavaLibrarySmalltalkM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibrarySmalltalkM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibrarySmalltalkM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibrarySmalltalkM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibrarySmalltalkM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibrarySmalltalkM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibrarySmalltalkM</module>
+        <module>../data/EntityOrderHistoryJavaLibrarySmalltalkM</module>
+        <module>../data/EntityPaymentGatewayJavaLibrarySmalltalkM</module>
+        <module>../data/EntityVisualTransformJavaLibrarySmalltalkM</module>
+        <module>../data/EntityUserJavaLibrarySmalltalkM</module>
+        <module>../data/EntityWorkflowJavaLibrarySmalltalkM</module>
+
+        <module>../SMTPConfigurationJavaLibrarySmalltalkM</module>
+        <module>../SMTPBaseJavaLibrarySmalltalkM</module>
+
+        <module>../VisualTransformJavaLibrarySmalltalkM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibrarySmalltalkM</module>
+        <module>../GatewayJavaLibrarySmalltalkM</module>
+        
+        <module>../WorkflowBaseJavaLibrarySmalltalkM</module>
+        <module>../WorkflowJavaLibrarySmalltalkM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibrarySmalltalkM</module>
+        <module>../BlisketPreVOJavaLibrarySmalltalkM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibrarySmalltalkM</module>
+
+        <module>../UserCommerceJavaLibrarySmalltalkM</module>
+
+        <module>../CustomizerValidatorsJavaLibrarySmalltalkM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibrarySmalltalkM</module>
+        <module>../BlisketBaseJavaLibrarySmalltalkM</module>
+
+        <module>../logging/LoggingGAEAllSmalltalkM</module>
+        <module>../BlisketJavaLibrarySmalltalkM</module>
+        
+    </modules>
+
+</project>
+

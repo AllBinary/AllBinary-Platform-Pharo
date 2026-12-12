@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMSmalltalk</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMSmalltalk</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibrarySmalltalkM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibrarySmalltalkM</module>
+        <!--
+        <module>../../../../working_thirdpartysmalltalk/security/BouncyCastleDESJavaLibrarySmalltalkM</module>
+        <module>../../../../working_thirdpartysmalltalk/communication/XmlRpc/XmlRpcJavaLibrarySmalltalkM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibrarySmalltalkM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibrarySmalltalkM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibrarySmalltalkM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibrarySmalltalkM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibrarySmalltalkM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibrarySmalltalkM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibrarySmalltalkM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibrarySmalltalkM</module>
+
+        <module>../../DebugJavaLibrarySmalltalkM</module>             
+        <module>../../ResourceLibrarySmalltalkM</module>
+        <module>../../ResourceJ2MEJavaLibrarySmalltalkM</module>
+        <!--<module>../../AndroidResourceLibrarySmalltalkM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibrarySmalltalkM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibrarySmalltalkM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibrarySmalltalkM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibrarySmalltalkM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibrarySmalltalkM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibrarySmalltalkM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibrarySmalltalkM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibrarySmalltalkM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibrarySmalltalkM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibrarySmalltalkM</module>
+
+        <module>../../media/graphics/animation/AnimationLibrarySmalltalkM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibrarySmalltalkM</module>
+
+        <module>../../games/GameInputLibrarySmalltalkM</module>
+
+        <module>../../games/GameScoresBaseJavaLibrarySmalltalkM</module>
+        <module>../../games/GameScoresBaseJ2MELibrarySmalltalkM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibrarySmalltalkM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibrarySmalltalkM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibrarySmalltalkM</module>   
+        <module>../../games/GameConfigurationJavaLibrarySmalltalkM</module>
+
+        <module>../../games/GameIntermissionLibrarySmalltalkM</module>
+
+        <module>../../GroupLibrarySmalltalkM</module>
+
+        <module>../../input/NoSensorJavaLibrarySmalltalkM</module>
+
+        <module>../../input/AllBinarySensorJavaLibrarySmalltalkM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibrarySmalltalkM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibrarySmalltalkM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibrarySmalltalkM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibrarySmalltalkM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibrarySmalltalkM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibrarySmalltalkM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibrarySmalltalkM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibrarySmalltalkM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibrarySmalltalkM</module>
+        <module>../../input/MotionGestureJavaLibrarySmalltalkM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibrarySmalltalkM</module>
+
+        <module>../../games/GameInputPersistanceLibrarySmalltalkM</module>
+        <module>../../games/GameInputNoPersistanceLibrarySmalltalkM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibrarySmalltalkM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibrarySmalltalkM</module>
+        <module>../../input/NoGyroSensorJavaLibrarySmalltalkM</module>
+        <module>../../input/JSEGyroSensorJavaLibrarySmalltalkM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibrarySmalltalkM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibrarySmalltalkM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibrarySmalltalkM</module>
+        <module>../../media/sound/NoPlayerJavaLibrarySmalltalkM</module>
+        <module>../../media/sound/SoundJ2MELibrarySmalltalkM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibrarySmalltalkM</module>
+        <module>../../media/motion/NoVibrateJavaLibrarySmalltalkM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibrarySmalltalkM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibrarySmalltalkM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibrarySmalltalkM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibrarySmalltalkM</module>
+        
+        <module>../../media/graphics/FormJavaLibrarySmalltalkM</module>
+        <module>../../media/graphics/FormBaseJavaLibrarySmalltalkM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibrarySmalltalkM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibrarySmalltalkM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibrarySmalltalkM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibrarySmalltalkM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibrarySmalltalkM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibrarySmalltalkM</module>
+        <module>../../games/GameResourceJavaLibrarySmalltalkM</module>
+        <module>../../games/GameSoundsJavaLibrarySmalltalkM</module>
+
+        <module>../../input/TouchInputLibrarySmalltalkP</module>
+
+        <module>../../media/MediaDataSmalltalkM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibrarySmalltalkM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibrarySmalltalkM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibrarySmalltalkM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibrarySmalltalkM</module>
+
+        <module>../../FullScreenNoneJavaLibrarySmalltalkM</module>
+        <!--
+        <module>../../FullScreenJavaLibrarySmalltalkM</module>
+        -->
+
+        <module>../../../physics/VelocityLibrarySmalltalkM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibrarySmalltalkM</module>
+
+        <module>../../lib/TrigJ2MELibrarySmalltalkM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibrarySmalltalkM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibrarySmalltalkM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibrarySmalltalkM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibrarySmalltalkM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibrarySmalltalkM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibrarySmalltalkM</module>
+
+        <module>../GameNotificationJavaLibrarySmalltalkM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibrarySmalltalkM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibrarySmalltalkM</module>
+        <module>../SWTJavaLibrarySmalltalkM</module>
+        <module>../GameJ2MELibrarySmalltalkM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOSmalltalkM</module>
+        -->
+    
+    </modules>
+
+</project>
+

@@ -1,0 +1,268 @@
+"Generated Code Do Not Modify"!
+
+JObject jclass: #JcGeographicMapTopViewGameLayerBehavior1 superclass: #JcGeographicMapTopViewLayerBehavior interfaces: #() slots: #(#f_logUtil #f_gravityUtil #f_geographicMapBehavior #f_autoStepBlocks #f_offsetY #f_previousGeographicMapCellPosition ) statics: #(#jci_JcGeographicMapTopViewGameLayerBehavior1) package: 'org.allbinary.game.behavior.topview' kind: 'class'!
+
+!JcGeographicMapTopViewGameLayerBehavior1 class methodsFor: 'java'!
+jclinit
+    jci_JcGeographicMapTopViewGameLayerBehavior1 == nil ifFalse: [^self].
+    jci_JcGeographicMapTopViewGameLayerBehavior1 := true.
+    JcGeographicMapTopViewLayerBehavior jclinit.
+    ^self
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jdefaults
+    super jdefaults.
+    f_autoStepBlocks := false.
+    f_offsetY := 0.
+    ^self
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jf_logUtil
+    ^f_logUtil
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jf_logUtil: a_value
+    ^f_logUtil := a_value
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jf_gravityUtil
+    ^f_gravityUtil
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jf_gravityUtil: a_value
+    ^f_gravityUtil := a_value
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jf_geographicMapBehavior
+    ^f_geographicMapBehavior
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jf_geographicMapBehavior: a_value
+    ^f_geographicMapBehavior := a_value
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jf_autoStepBlocks
+    ^f_autoStepBlocks
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jf_autoStepBlocks: a_value
+    ^f_autoStepBlocks := a_value
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jf_offsetY
+    ^f_offsetY
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jf_offsetY: a_value
+    ^f_offsetY := a_value
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jf_previousGeographicMapCellPosition
+    ^f_previousGeographicMapCellPosition
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jf_previousGeographicMapCellPosition: a_value
+    ^f_previousGeographicMapCellPosition := a_value
+! !
+
+    
+!JcGeographicMapTopViewGameLayerBehavior1 class methodsFor: 'java'!
+jnew: a_maxGravityActionIndex _: a_autoStepBlocks _: a_offsetY
+    | t |
+    JcGeographicMapTopViewGameLayerBehavior1 jclinit.
+    t := JcGeographicMapTopViewGameLayerBehavior1 basicNew jdefaults.
+    t jinit_JcGeographicMapTopViewGameLayerBehavior1: a_maxGravityActionIndex _: a_autoStepBlocks _: a_offsetY.
+    ^t
+! !
+
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jinit_JcGeographicMapTopViewGameLayerBehavior1: a_maxGravityActionIndex _: a_autoStepBlocks _: a_offsetY
+    | l_maxGravityActionIndex l_autoStepBlocks l_offsetY |
+    l_maxGravityActionIndex := a_maxGravityActionIndex.
+    l_autoStepBlocks := a_autoStepBlocks.
+    l_offsetY := a_offsetY.
+        self jinit_JcGeographicMapTopViewLayerBehavior: l_maxGravityActionIndex.
+    f_logUtil := (JcLogUtil jm_getInstance).
+    f_gravityUtil := (JcGravityUtil jm_getInstance).
+    f_geographicMapBehavior := (JcMultiGeographicMapBehavior jnew).
+    f_previousGeographicMapCellPosition := (JcSimpleGeographicMapCellPositionFactory jst_NULL_GEOGRAPHIC_MAP_CELL_POSITION).
+        (f_autoStepBlocks := l_autoStepBlocks).
+        (f_offsetY := l_offsetY).
+    ^self
+! !
+
+    
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jm_gravity: a_velocityProperties _: a_geographicMapInterfaceArray _: a_geographicMapCellTypeArray _: a_geographicMapCellPosition
+    | l_velocityProperties l_geographicMapInterfaceArray l_geographicMapCellTypeArray l_geographicMapCellPosition l_hasSolidBlock |
+    l_velocityProperties := a_velocityProperties.
+    l_geographicMapInterfaceArray := a_geographicMapInterfaceArray.
+    l_geographicMapCellTypeArray := a_geographicMapCellTypeArray.
+    l_geographicMapCellPosition := a_geographicMapCellPosition.
+    ((a_velocityProperties notNil and: [(JR is: a_velocityProperties ofClassNamed: #JcVelocityProperties) not]) or: [(a_geographicMapCellPosition notNil and: [(JR is: a_geographicMapCellPosition ofClassNamed: #JcGeographicMapCellPosition) not])]) ifTrue: [^super jm_gravity: a_velocityProperties _: a_geographicMapInterfaceArray _: a_geographicMapCellTypeArray _: a_geographicMapCellPosition].
+        ((l_geographicMapCellPosition jne: (JcSimpleGeographicMapCellPositionFactory jst_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) ifTrue: [
+            (f_geographicMapBehavior jm_getCellTypeAt: l_geographicMapInterfaceArray _: l_geographicMapCellTypeArray _: l_geographicMapCellPosition).
+            l_hasSolidBlock := (self jm_hasSolidBlock: l_geographicMapInterfaceArray _: l_geographicMapCellTypeArray).
+            ((l_hasSolidBlock not)) ifTrue: [
+                (f_gravityUtil jm_process: l_velocityProperties _: (f_gravityUtil jf_GAME_GRAVITY_VELOCITY)).
+                (l_velocityProperties jm_limitXYToForwardAndReverseMaxVelocity).
+                (self jm_gravity)] ifFalse: []].
+! !
+
+    
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jm_getPosition: a_geographicMapInterfaceArray _: a_layer _: a_x _: a_y
+    | l_geographicMapInterfaceArray l_layer l_x l_y l_xCellPosition l_yCellPosition |
+    l_geographicMapInterfaceArray := a_geographicMapInterfaceArray.
+    l_layer := a_layer.
+    l_x := a_x.
+    l_y := a_y.
+        l_xCellPosition := (((((l_layer jm_getXP) + ((l_x negated) ji)) ji) + (l_layer jm_getWidth)) ji).
+        l_yCellPosition := (((((l_layer jm_getYP) + ((l_y negated) ji)) ji) + (l_layer jm_getHeight)) ji).
+        ^((l_geographicMapInterfaceArray at: 0 + 1) jm_getCellPositionAtXYNoThrow: l_xCellPosition _: l_yCellPosition).
+! !
+
+    
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jm_getLeftPosition: a_geographicMapInterfaceArray _: a_layer
+    | l_geographicMapInterfaceArray l_layer l_xCellPosition l_yCellPosition |
+    l_geographicMapInterfaceArray := a_geographicMapInterfaceArray.
+    l_layer := a_layer.
+        l_xCellPosition := (l_layer jm_getXP).
+        l_yCellPosition := (((l_layer jm_getYP) + (l_layer jm_getHeight)) ji).
+        ^((l_geographicMapInterfaceArray at: 0 + 1) jm_getCellPositionAtXYNoThrow: l_xCellPosition _: l_yCellPosition).
+! !
+
+    
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jm_getRightPosition: a_geographicMapInterfaceArray _: a_layer
+    | l_geographicMapInterfaceArray l_layer l_xCellPosition l_yCellPosition |
+    l_geographicMapInterfaceArray := a_geographicMapInterfaceArray.
+    l_layer := a_layer.
+        l_xCellPosition := (((l_layer jm_getXP) + (l_layer jm_getWidth)) ji).
+        l_yCellPosition := (((l_layer jm_getYP) + (l_layer jm_getHeight)) ji).
+        ^((l_geographicMapInterfaceArray at: 0 + 1) jm_getCellPositionAtXYNoThrow: l_xCellPosition _: l_yCellPosition).
+! !
+
+    
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation: a_geographicMapInterfaceArray _: a_geographicMapCellTypeArray _: a_velocityProperties _: a_layer _: a_x _: a_y
+    | l_geographicMapInterfaceArray l_geographicMapCellTypeArray l_velocityProperties l_layer l_x l_y l_geographicMapCellPosition l_possibleStepGeographicMapCellPosition l_tiledLayer l_hasSolidBlock |
+    l_geographicMapInterfaceArray := a_geographicMapInterfaceArray.
+    l_geographicMapCellTypeArray := a_geographicMapCellTypeArray.
+    l_velocityProperties := a_velocityProperties.
+    l_layer := a_layer.
+    l_x := a_x.
+    l_y := a_y.
+    ((a_velocityProperties notNil and: [(JR is: a_velocityProperties ofClassNamed: #JcVelocityProperties) not]) or: [(a_layer notNil and: [(JR is: a_layer ofClassNamed: #JcAllBinaryLayer) not])]) ifTrue: [^super jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation: a_geographicMapInterfaceArray _: a_geographicMapCellTypeArray _: a_velocityProperties _: a_layer _: a_x _: a_y].
+        l_geographicMapCellPosition := (self jm_getPosition: l_geographicMapInterfaceArray _: l_layer _: l_x _: l_y).
+        (((f_previousGeographicMapCellPosition jne: l_geographicMapCellPosition) and: [(l_geographicMapCellPosition jne: (JcSimpleGeographicMapCellPositionFactory jst_NULL_GEOGRAPHIC_MAP_CELL_POSITION))])) ifTrue: [
+            l_possibleStepGeographicMapCellPosition := l_geographicMapCellPosition.
+            l_tiledLayer := ((l_geographicMapInterfaceArray at: 0 + 1) jm_getAllBinaryTiledLayer).
+            ((((((l_possibleStepGeographicMapCellPosition jm_getColumn) > 0) and: [((l_possibleStepGeographicMapCellPosition jm_getRow) > 0)]) and: [((l_possibleStepGeographicMapCellPosition jm_getColumn) < (l_tiledLayer jm_getColumns))]) and: [((l_possibleStepGeographicMapCellPosition jm_getRow) < (l_tiledLayer jm_getRows))])) ifTrue: [
+                (f_geographicMapBehavior jm_getCellTypeAt: l_geographicMapInterfaceArray _: l_geographicMapCellTypeArray _: l_possibleStepGeographicMapCellPosition).
+                l_hasSolidBlock := (self jm_hasSolidBlock: l_geographicMapInterfaceArray _: l_geographicMapCellTypeArray).
+                (l_hasSolidBlock) ifTrue: [
+                    ((l_velocityProperties jm_getVelocityXBasicDecimalP) jm_setint: 0).
+                    (f_previousGeographicMapCellPosition := (JcSimpleGeographicMapCellPositionFactory jst_NULL_GEOGRAPHIC_MAP_CELL_POSITION)).
+                    ^(JcSimpleGeographicMapCellPositionFactory jst_NULL_GEOGRAPHIC_MAP_CELL_POSITION)] ifFalse: [
+                    (f_previousGeographicMapCellPosition := l_possibleStepGeographicMapCellPosition).
+                    ^l_possibleStepGeographicMapCellPosition]]].
+        (f_previousGeographicMapCellPosition := (JcSimpleGeographicMapCellPositionFactory jst_NULL_GEOGRAPHIC_MAP_CELL_POSITION)).
+        ^(JcSimpleGeographicMapCellPositionFactory jst_NULL_GEOGRAPHIC_MAP_CELL_POSITION).
+! !
+
+    
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jm_moveAndLand: a_geographicMapInterfaceArray _: a_geographicMapCellTypeArray _: a_geographicMapCellPosition _: a_velocityProperties _: a_layer _: a_x _: a_y
+    | l_geographicMapInterfaceArray l_geographicMapCellTypeArray l_geographicMapCellPosition l_velocityProperties l_layer l_x l_y l_topViewCharacterInterface |
+    l_geographicMapInterfaceArray := a_geographicMapInterfaceArray.
+    l_geographicMapCellTypeArray := a_geographicMapCellTypeArray.
+    l_geographicMapCellPosition := a_geographicMapCellPosition.
+    l_velocityProperties := a_velocityProperties.
+    l_layer := a_layer.
+    l_x := a_x.
+    l_y := a_y.
+    ((a_geographicMapCellPosition notNil and: [(JR is: a_geographicMapCellPosition ofClassNamed: #JcGeographicMapCellPosition) not]) or: [(a_velocityProperties notNil and: [(JR is: a_velocityProperties ofClassNamed: #JcVelocityProperties) not]) or: [(a_layer notNil and: [(JR is: a_layer ofClassNamed: #JcAllBinaryLayer) not])]]) ifTrue: [^super jm_moveAndLand: a_geographicMapInterfaceArray _: a_geographicMapCellTypeArray _: a_geographicMapCellPosition _: a_velocityProperties _: a_layer _: a_x _: a_y].
+        ((l_geographicMapCellPosition jne: (JcSimpleGeographicMapCellPositionFactory jst_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) ifTrue: [
+            l_topViewCharacterInterface := (l_layer).
+            (l_topViewCharacterInterface jm_terrainMove: l_geographicMapInterfaceArray _: l_geographicMapCellTypeArray _: l_x _: l_y)] ifFalse: [].
+! !
+
+    
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jm_move: a_geographicMapInterfaceArray _: a_geographicMapCellTypeArray _: a_velocityProperties _: a_layer _: a_x _: a_y
+    | l_geographicMapInterfaceArray l_geographicMapCellTypeArray l_velocityProperties l_layer l_x l_y l_geographicMapCellPosition |
+    l_geographicMapInterfaceArray := a_geographicMapInterfaceArray.
+    l_geographicMapCellTypeArray := a_geographicMapCellTypeArray.
+    l_velocityProperties := a_velocityProperties.
+    l_layer := a_layer.
+    l_x := a_x.
+    l_y := a_y.
+    ((a_velocityProperties notNil and: [(JR is: a_velocityProperties ofClassNamed: #JcVelocityProperties) not]) or: [(a_layer notNil and: [(JR is: a_layer ofClassNamed: #JcAllBinaryLayer) not])]) ifTrue: [^super jm_move: a_geographicMapInterfaceArray _: a_geographicMapCellTypeArray _: a_velocityProperties _: a_layer _: a_x _: a_y].
+        l_geographicMapCellPosition := (self jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation: l_geographicMapInterfaceArray _: l_geographicMapCellTypeArray _: l_velocityProperties _: l_layer _: l_x _: l_y).
+        (self jm_moveAndLand: l_geographicMapInterfaceArray _: l_geographicMapCellTypeArray _: l_geographicMapCellPosition _: l_velocityProperties _: l_layer _: l_x _: l_y).
+        ((l_geographicMapCellPosition jeq: (JcSimpleGeographicMapCellPositionFactory jst_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) ifTrue: [
+            ^false] ifFalse: [
+            ^true].
+! !
+
+    
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jm_left: a_geographicMapInterfaceArray _: a_geographicMapCellTypeArray _: a_velocityProperties _: a_layer
+    | l_geographicMapInterfaceArray l_geographicMapCellTypeArray l_velocityProperties l_layer l_geographicMapCellPosition l_possibleStepGeographicMapCellPosition l_hasSolidBlock l_topViewCharacterInterface |
+    l_geographicMapInterfaceArray := a_geographicMapInterfaceArray.
+    l_geographicMapCellTypeArray := a_geographicMapCellTypeArray.
+    l_velocityProperties := a_velocityProperties.
+    l_layer := a_layer.
+    ((a_velocityProperties notNil and: [(JR is: a_velocityProperties ofClassNamed: #JcVelocityProperties) not]) or: [(a_layer notNil and: [(JR is: a_layer ofClassNamed: #JcAllBinaryLayer) not])]) ifTrue: [^super jm_left: a_geographicMapInterfaceArray _: a_geographicMapCellTypeArray _: a_velocityProperties _: a_layer].
+        l_geographicMapCellPosition := (self jm_getLeftPosition: l_geographicMapInterfaceArray _: l_layer).
+        ((l_geographicMapCellPosition jne: (JcSimpleGeographicMapCellPositionFactory jst_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) ifTrue: [
+            l_possibleStepGeographicMapCellPosition := (((l_geographicMapInterfaceArray at: 0 + 1) jm_getGeographicMapCellPositionFactory) jm_getAt: (l_geographicMapCellPosition jm_getColumn) _: (((l_geographicMapCellPosition jm_getRow) - 1) ji)).
+            (f_geographicMapBehavior jm_getCellTypeAt: l_geographicMapInterfaceArray _: l_geographicMapCellTypeArray _: l_possibleStepGeographicMapCellPosition).
+            l_hasSolidBlock := (self jm_hasSolidBlock: l_geographicMapInterfaceArray _: l_geographicMapCellTypeArray).
+            (l_hasSolidBlock) ifTrue: [
+                (f_autoStepBlocks) ifTrue: [
+                    l_topViewCharacterInterface := (l_layer).
+                    (l_topViewCharacterInterface jm_leftp)] ifFalse: [
+                    ((l_velocityProperties jm_getVelocityXBasicDecimalP) jm_setint: 0)]] ifFalse: [
+                l_topViewCharacterInterface := (l_layer).
+                (l_topViewCharacterInterface jm_leftp)]].
+! !
+
+    
+!JcGeographicMapTopViewGameLayerBehavior1 methodsFor: 'java'!
+jm_right: a_geographicMapInterfaceArray _: a_geographicMapCellTypeArray _: a_velocityProperties _: a_layer
+    | l_geographicMapInterfaceArray l_geographicMapCellTypeArray l_velocityProperties l_layer l_geographicMapCellPosition l_possibleStepGeographicMapCellPosition l_hasSolidBlock l_topViewCharacterInterface |
+    l_geographicMapInterfaceArray := a_geographicMapInterfaceArray.
+    l_geographicMapCellTypeArray := a_geographicMapCellTypeArray.
+    l_velocityProperties := a_velocityProperties.
+    l_layer := a_layer.
+    ((a_velocityProperties notNil and: [(JR is: a_velocityProperties ofClassNamed: #JcVelocityProperties) not]) or: [(a_layer notNil and: [(JR is: a_layer ofClassNamed: #JcAllBinaryLayer) not])]) ifTrue: [^super jm_right: a_geographicMapInterfaceArray _: a_geographicMapCellTypeArray _: a_velocityProperties _: a_layer].
+        l_geographicMapCellPosition := (self jm_getRightPosition: l_geographicMapInterfaceArray _: l_layer).
+        ((l_geographicMapCellPosition jne: (JcSimpleGeographicMapCellPositionFactory jst_NULL_GEOGRAPHIC_MAP_CELL_POSITION))) ifTrue: [
+            l_possibleStepGeographicMapCellPosition := (((l_geographicMapInterfaceArray at: 0 + 1) jm_getGeographicMapCellPositionFactory) jm_getAt: (l_geographicMapCellPosition jm_getColumn) _: (((l_geographicMapCellPosition jm_getRow) - 1) ji)).
+            (f_geographicMapBehavior jm_getCellTypeAt: l_geographicMapInterfaceArray _: l_geographicMapCellTypeArray _: l_possibleStepGeographicMapCellPosition).
+            l_hasSolidBlock := (self jm_hasSolidBlock: l_geographicMapInterfaceArray _: l_geographicMapCellTypeArray).
+            (l_hasSolidBlock) ifTrue: [
+                (f_autoStepBlocks) ifTrue: [
+                    l_topViewCharacterInterface := (l_layer).
+                    (l_topViewCharacterInterface jm_rightp)] ifFalse: [
+                    ((l_velocityProperties jm_getVelocityXBasicDecimalP) jm_setint: 0)]] ifFalse: [
+                l_topViewCharacterInterface := (l_layer).
+                (l_topViewCharacterInterface jm_rightp)]].
+! !
+

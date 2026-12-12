@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMSmalltalk</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMSmalltalk</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibrarySmalltalkM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibrarySmalltalkM</module>
+
+        <module>../../../physics/MovementJavaLibrarySmalltalkM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibrarySmalltalkM</module>
+        <module>../../games/PickupGameJavaLibrarySmalltalkM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibrarySmalltalkM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibrarySmalltalkM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibrarySmalltalkM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibrarySmalltalkM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibrarySmalltalkM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibrarySmalltalkM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibrarySmalltalkM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibrarySmalltalkM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibrarySmalltalkM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibrarySmalltalkM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibrarySmalltalkM</module>
+        <module>../../games/GameScoresBaseHTMLLibrarySmalltalkM</module>
+        <module>../../games/GameScoresBaseJ2MELibrarySmalltalkM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibrarySmalltalkM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibrarySmalltalkM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibrarySmalltalkM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibrarySmalltalkM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibrarySmalltalkM</module>
+        <module>../../games/CollisionLibrarySmalltalkM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibrarySmalltalkM</module>
+
+        <module>../../games/PickupLayerJavaLibrarySmalltalkM</module>
+
+        <module>../../games/DamageGameJavaLibrarySmalltalkM</module>
+        <module>../../games/DropJavaLibrarySmalltalkM</module>
+        <module>../../games/WeaponLayerJavaLibrarySmalltalkM</module>
+
+        <module>../../games/CombatGameJavaLibrarySmalltalkM</module>
+        <module>../../games/LifeJavaLibrarySmalltalkM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibrarySmalltalkM</module>
+        <module>../../games/LifeOrDeathDataJavaLibrarySmalltalkM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibrarySmalltalkM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibrarySmalltalkM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibrarySmalltalkM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibrarySmalltalkM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibrarySmalltalkM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibrarySmalltalkM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackSmalltalkP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../worksmalltalk/j2me/games/strategy/rts/RTSGameJavaLibrarySmalltalkP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibrarySmalltalkP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibrarySmalltalkM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibrarySmalltalkM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibrarySmalltalkM</module>
+
+        <module>../../input/TrackingEventJavaLibrarySmalltalkM</module>
+        <module>../../../game/behavior/BehaviorLibrarySmalltalkP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibrarySmalltalkP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibrarySmalltalkM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibrarySmalltalkM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibrarySmalltalkM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibrarySmalltalkM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

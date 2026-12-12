@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMSmalltalk</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMSmalltalk</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibrarySmalltalkM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibrarySmalltalkM</module>
+                <module>../../games/GameScoresJ2MEJavaLibrarySmalltalkM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibrarySmalltalkM</module>
+                <module>../../games/GameScoresLocalLibrarySmalltalkM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibrarySmalltalkM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibrarySmalltalkM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibrarySmalltalkM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibrarySmalltalkM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibrarySmalltalkM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibrarySmalltalkM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibrarySmalltalkM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibrarySmalltalkM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibrarySmalltalkM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../worksmalltalk/j2me/media/graphics/FormJMEJavaLibrarySmalltalkM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../worksmalltalk/j2me/media/graphics/FormJSEJavaLibrarySmalltalkM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibrarySmalltalkM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibrarySmalltalkM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibrarySmalltalkM</module>-->
+
+        <!--
+                <module>../../../../worksmalltalk/j2me/ScreenCaptureAndroidJavaLibrarySmalltalkM</module>
+        -->
+    </modules>
+
+</project>
+

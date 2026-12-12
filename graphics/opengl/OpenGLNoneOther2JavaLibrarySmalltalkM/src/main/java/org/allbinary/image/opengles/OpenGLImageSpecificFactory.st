@@ -1,0 +1,64 @@
+"Generated Code Do Not Modify"!
+
+JObject jclass: #JcOpenGLImageSpecificFactory superclass: #JObject interfaces: #() slots: #(#f_updating ) statics: #(#jci_JcOpenGLImageSpecificFactory #js_JcOpenGLImageSpecificFactory_instance) package: 'org.allbinary.image.opengles' kind: 'class'!
+
+!JcOpenGLImageSpecificFactory class methodsFor: 'java'!
+jclinit
+    jci_JcOpenGLImageSpecificFactory == nil ifFalse: [^self].
+    jci_JcOpenGLImageSpecificFactory := true.
+    js_JcOpenGLImageSpecificFactory_instance := (JcOpenGLImageSpecificFactory jnew).
+    ^self
+! !
+
+!JcOpenGLImageSpecificFactory class methodsFor: 'java'!
+jst_instance
+    JcOpenGLImageSpecificFactory jclinit.
+    ^js_JcOpenGLImageSpecificFactory_instance
+! !
+
+!JcOpenGLImageSpecificFactory class methodsFor: 'java'!
+jst_instance: a_value
+    JcOpenGLImageSpecificFactory jclinit.
+    ^js_JcOpenGLImageSpecificFactory_instance := a_value
+! !
+
+!JcOpenGLImageSpecificFactory methodsFor: 'java'!
+jdefaults
+    super jdefaults.
+    f_updating := false.
+    ^self
+! !
+
+!JcOpenGLImageSpecificFactory methodsFor: 'java'!
+jf_updating
+    ^f_updating
+! !
+
+!JcOpenGLImageSpecificFactory methodsFor: 'java'!
+jf_updating: a_value
+    ^f_updating := a_value
+! !
+
+!JcOpenGLImageSpecificFactory class methodsFor: 'java'!
+jnew
+    | t |
+    JcOpenGLImageSpecificFactory jclinit.
+    t := JcOpenGLImageSpecificFactory basicNew jdefaults.
+    t jinit_JcOpenGLImageSpecificFactory.
+    ^t
+! !
+
+!JcOpenGLImageSpecificFactory methodsFor: 'java'!
+jinit_JcOpenGLImageSpecificFactory
+    self jinit_JObject.
+    f_updating := false.
+    ^self
+! !
+
+    
+!JcOpenGLImageSpecificFactory class methodsFor: 'java'!
+jm_getInstance
+    JcOpenGLImageSpecificFactory jclinit.
+        ^js_JcOpenGLImageSpecificFactory_instance.
+! !
+
